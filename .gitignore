@@ -1,0 +1,27 @@
+# Virtual Environment
+driftlens-research/
+venv/
+env/
+.venv/
+
+# Python cache
+_OPCODE_CACHE__/
+__pycache__/
+*.pyc
+
+# Data folder
+data/
+
+# Results folder
+results/
+
+# Logs
+*.log
+
+# Environment variables
+Rev.*
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
