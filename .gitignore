@@ -10,10 +10,17 @@ __pycache__/
 *.pyc
 
 # Data folder
-data/
+data/*
+!data/*.py
 
 # Results folder
-results/
+results/*
+!results/phase1_20260304_201031/
+results/phase1_20260304_201031/*
+!results/phase1_20260304_201031/sudden_drift.png
+!results/phase3_20260304_201948/
+results/phase3_20260304_201948/*
+!results/phase3_20260304_201948/explanation_dashboard.png
 
 # Logs
 *.log

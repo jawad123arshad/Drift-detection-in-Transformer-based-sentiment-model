@@ -29,9 +29,9 @@ model:
   device: "cpu"  # Use CPU for your AMD laptop
 
 driftlens:
-  window_size: 100
+  window_size: 200
   stride: 10
-  threshold_percentile: 95
+  threshold_percentile: 98
   distance_metric: "frechet"  # frechet, euclidean, cosine
   
 experiment:
